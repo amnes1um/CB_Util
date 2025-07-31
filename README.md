@@ -34,4 +34,4 @@ python converter.py
 
 ## Пример вывода
 
-![Пример вывода](Capture.png)
+![Пример вывода](Capture.PNG)
